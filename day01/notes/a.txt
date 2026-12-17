@@ -1,0 +1,5 @@
+total 1
+drwxr-xr-x 1 prate 197609 0 Dec  3 19:37 ./
+drwxr-xr-x 1 prate 197609 0 Dec  3 18:58 ../
+-rw-r--r-- 1 prate 197609 0 Dec  3 19:38 a.txt
+-rw-r--r-- 1 prate 197609 8 Dec  3 19:37 backup.txt
